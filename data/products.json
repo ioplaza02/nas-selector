@@ -1,6 +1,334 @@
 {
-  "updatedAt": "2026-12-01T08:29:51.573Z",
+  "updatedAt": "2026-12-02T15:02:03.419Z",
   "products": [
+    {
+      "id": "hdl2-lh",
+      "name": "LAN DISK（HDL2-LHシリーズ）",
+      "series": "LAN DISK L",
+      "os": "Linux OS",
+      "install": "BOXタイプ",
+      "bay": "2ベイ",
+      "officeSize": "大規模：～150人",
+      "officeSizeMax": 150,
+      "maintenanceService": {
+        "name": "訪問安心保守5年（ISS-NHI-PR5）",
+        "url": "https://www.iodata.jp/support/service/iss/maintenance/nas/lineup.htm#lineup01"
+      },
+      "imageUrl": "https://www.iodata.jp/image/hdl2-lh_l.jpg",
+      "raidSupport": [
+        "RAIDeX",
+        "RAID 0",
+        "RAID 1"
+      ],
+      "defaultRaid": "RAIDeX",
+      "warrantyYears": 3,
+      "status": "現行",
+      "features": [
+        "RAIDeX",
+        "10GbE",
+        "NAS専用HDD",
+        "データ復旧サービス",
+        "リモートアクセス",
+        "NarSuS",
+        "NarSuSクラウドバックアップ",
+        "ワンタッチセキュア",
+        "多要素認証",
+        "ログインロックアウト"
+      ],
+      "lanSpeedMax": "10G",
+      "lanMaxPorts": 2,
+      "specDetails": {
+        "cpu": "intel Atom X7433RE 3.4GHz／4コア／4スレッド",
+        "memoryCapacity": "DDR5 8GB",
+        "osEdition": "Linux OS（オリジナル）",
+        "lanPort": "10GbE LAN port （10GBASE-T／5GBASE-T／2.5GBASE-T／1000BASE-T／100BASE-TX）背面×2 / 2.5GbE LAN port （2.5GBASE-T／1000BASE-T）背面×1",
+        "usbPort": null,
+        "videoOutput": null
+      },
+      "variants": [
+        {
+          "sku": "HDL2-LH02",
+          "capacityTB": 2,
+          "priceIncTax": 319000,
+          "jan": "4957180185309",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 1,
+            "raid1": 1,
+            "raid0": 2
+          }
+        },
+        {
+          "sku": "HDL2-LH02/02",
+          "capacityTB": 2,
+          "priceIncTax": 385000,
+          "jan": "4957180185514",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 1,
+            "raid1": 1,
+            "raid0": 2
+          }
+        },
+        {
+          "sku": "HDL2-LH04",
+          "capacityTB": 4,
+          "priceIncTax": 330000,
+          "jan": "4957180185316",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 2,
+            "raid1": 2,
+            "raid0": 4
+          }
+        },
+        {
+          "sku": "HDL2-LH04/04",
+          "capacityTB": 4,
+          "priceIncTax": 396000,
+          "jan": "4957180185521",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 2,
+            "raid1": 2,
+            "raid0": 4
+          }
+        },
+        {
+          "sku": "HDL2-LH08",
+          "capacityTB": 8,
+          "priceIncTax": 352000,
+          "jan": "4957180185323",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 4,
+            "raid1": 4,
+            "raid0": 8
+          }
+        },
+        {
+          "sku": "HDL2-LH08/08",
+          "capacityTB": 8,
+          "priceIncTax": 484000,
+          "jan": "4957180185538",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 4,
+            "raid1": 4,
+            "raid0": 8
+          }
+        },
+        {
+          "sku": "HDL2-LH16",
+          "capacityTB": 16,
+          "priceIncTax": 462000,
+          "jan": "4957180185330",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 8,
+            "raid1": 8,
+            "raid0": 16
+          }
+        },
+        {
+          "sku": "HDL2-LH16/16",
+          "capacityTB": 16,
+          "priceIncTax": 720500,
+          "jan": "4957180185545",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 8,
+            "raid1": 8,
+            "raid0": 16
+          }
+        },
+        {
+          "sku": "HDL2-LH32",
+          "capacityTB": 32,
+          "priceIncTax": 781000,
+          "jan": "4957180185347",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 16,
+            "raid1": 16,
+            "raid0": 32
+          }
+        },
+        {
+          "sku": "HDL2-LH48",
+          "capacityTB": 48,
+          "priceIncTax": 979000,
+          "jan": "4957180185354",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 24,
+            "raid1": 24,
+            "raid0": 48
+          }
+        },
+        {
+          "sku": "HDL2-LH64",
+          "capacityTB": 64,
+          "priceIncTax": 1331000,
+          "jan": "4957180185361",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 32,
+            "raid1": 32,
+            "raid0": 64
+          }
+        }
+      ],
+      "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-lh/",
+      "lastCheckedAt": "2026-12-02T14:56:45.919Z",
+      "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
+      "cloudTelework": false,
+      "cloudBcp": true
+    },
+    {
+      "id": "hdl4-lhu",
+      "name": "LAN DISK（HDL4-LHUシリーズ）",
+      "series": "LAN DISK L",
+      "os": "Linux OS",
+      "install": "ラックマウントタイプ",
+      "bay": "4ベイ",
+      "officeSize": "大規模：～150人",
+      "officeSizeMax": 150,
+      "maintenanceService": {
+        "name": "訪問安心保守5年（ISS-NHI-PR5）",
+        "url": "https://www.iodata.jp/support/service/iss/maintenance/nas/lineup.htm#lineup01"
+      },
+      "imageUrl": "https://www.iodata.jp/image/hdl4-lhu_l.jpg",
+      "raidSupport": [
+        "RAIDeX",
+        "RAID 0",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "defaultRaid": "RAIDeX",
+      "warrantyYears": 3,
+      "status": "現行",
+      "features": [
+        "RAIDeX",
+        "10GbE",
+        "NAS専用HDD",
+        "データ復旧サービス",
+        "リモートアクセス",
+        "NarSuS",
+        "NarSuSクラウドバックアップ",
+        "ワンタッチセキュア",
+        "多要素認証",
+        "ログインロックアウト"
+      ],
+      "lanSpeedMax": "10G",
+      "lanMaxPorts": 2,
+      "specDetails": {
+        "cpu": "intel Atom X7433RE 3.4GHz／4コア／4スレッド",
+        "memoryCapacity": "DDR5 8GB",
+        "osEdition": "Linux OS（オリジナル）",
+        "lanPort": "10GbE LAN port （10GBASE-T／5GBASE-T／2.5GBASE-T／1000BASE-T／100BASE-TX）背面×2 / 2.5GbE LAN port （2.5GBASE-T／1000BASE-T）背面×1",
+        "usbPort": null,
+        "videoOutput": null
+      },
+      "variants": [
+        {
+          "sku": "HDL4-LH04U",
+          "capacityTB": 4,
+          "priceIncTax": 500500,
+          "jan": "4957180185446",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 2,
+            "raid6": 2,
+            "raid5": 3,
+            "raid0": 4
+          }
+        },
+        {
+          "sku": "HDL4-LH08U",
+          "capacityTB": 8,
+          "priceIncTax": 522500,
+          "jan": "4957180185453",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 4,
+            "raid6": 4,
+            "raid5": 6,
+            "raid0": 8
+          }
+        },
+        {
+          "sku": "HDL4-LH16U",
+          "capacityTB": 16,
+          "priceIncTax": 577500,
+          "jan": "4957180185460",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 8,
+            "raid6": 8,
+            "raid5": 12,
+            "raid0": 16
+          }
+        },
+        {
+          "sku": "HDL4-LH32U",
+          "capacityTB": 32,
+          "priceIncTax": 808500,
+          "jan": "4957180185477",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 16,
+            "raid6": 16,
+            "raid5": 24,
+            "raid0": 32
+          }
+        },
+        {
+          "sku": "HDL4-LH64U",
+          "capacityTB": 64,
+          "priceIncTax": 1237500,
+          "jan": "4957180185484",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 32,
+            "raid6": 32,
+            "raid5": 48,
+            "raid0": 64
+          }
+        },
+        {
+          "sku": "HDL4-LH96U",
+          "capacityTB": 96,
+          "priceIncTax": 1699500,
+          "jan": "4957180185491",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 48,
+            "raid6": 48,
+            "raid5": 72,
+            "raid0": 96
+          }
+        },
+        {
+          "sku": "HDL4-LH128U",
+          "capacityTB": 128,
+          "priceIncTax": 2348500,
+          "jan": "4957180185507",
+          "status": "現行",
+          "effectiveCapacityTB": {
+            "raidex": 64,
+            "raid6": 64,
+            "raid5": 96,
+            "raid0": 128
+          }
+        }
+      ],
+      "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-lhu/",
+      "lastCheckedAt": "2026-12-02T14:56:50.938Z",
+      "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
+      "cloudTelework": false,
+      "cloudBcp": true
+    },
     {
       "id": "hdl6-hb",
       "name": "LAN DISK（HDL6-HBシリーズ）",
@@ -155,7 +483,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl6-hb/",
-      "lastCheckedAt": "2026-12-01T08:24:15.727Z",
+      "lastCheckedAt": "2026-12-02T14:56:55.985Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": true,
       "cloudBcp": true
@@ -275,7 +603,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-hbex/",
-      "lastCheckedAt": "2026-12-01T08:24:20.930Z",
+      "lastCheckedAt": "2026-12-02T14:57:00.859Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": true,
       "cloudBcp": true
@@ -425,7 +753,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-hb/",
-      "lastCheckedAt": "2026-12-01T08:24:26.308Z",
+      "lastCheckedAt": "2026-12-02T14:57:06.415Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": true,
       "cloudBcp": true
@@ -569,7 +897,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-lx/",
-      "lastCheckedAt": "2026-12-01T08:24:31.636Z",
+      "lastCheckedAt": "2026-12-02T14:57:11.338Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": true
@@ -669,7 +997,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-lx/",
-      "lastCheckedAt": "2026-12-01T08:24:36.737Z",
+      "lastCheckedAt": "2026-12-02T14:57:16.250Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": true
@@ -813,7 +1141,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-lxu/",
-      "lastCheckedAt": "2026-12-01T08:24:41.841Z",
+      "lastCheckedAt": "2026-12-02T14:57:21.175Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": true
@@ -950,7 +1278,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-xab-u/",
-      "lastCheckedAt": "2026-12-01T08:24:47.277Z",
+      "lastCheckedAt": "2026-12-02T14:57:26.165Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h2",
       "cloudTelework": true,
       "cloudBcp": true
@@ -1050,7 +1378,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-xab/",
-      "lastCheckedAt": "2026-12-01T08:24:52.406Z",
+      "lastCheckedAt": "2026-12-02T14:57:31.194Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h2",
       "cloudTelework": false,
       "cloudBcp": true
@@ -1153,7 +1481,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-lvb/",
-      "lastCheckedAt": "2026-12-01T08:24:57.551Z",
+      "lastCheckedAt": "2026-12-02T14:57:36.111Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": false
@@ -1251,7 +1579,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-lvb/",
-      "lastCheckedAt": "2026-12-01T08:25:02.820Z",
+      "lastCheckedAt": "2026-12-02T14:57:41.033Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": true
@@ -1354,7 +1682,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-lvub/",
-      "lastCheckedAt": "2026-12-01T08:25:08.052Z",
+      "lastCheckedAt": "2026-12-02T14:57:45.891Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": true
@@ -1463,7 +1791,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-lenb/",
-      "lastCheckedAt": "2026-12-01T08:25:13.419Z",
+      "lastCheckedAt": "2026-12-02T14:57:50.841Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-e1",
       "cloudTelework": true,
       "cloudBcp": true
@@ -1547,7 +1875,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl1-lenb/",
-      "lastCheckedAt": "2026-12-01T08:25:18.644Z",
+      "lastCheckedAt": "2026-12-02T14:57:55.716Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-e1",
       "cloudTelework": true,
       "cloudBcp": true
@@ -1642,7 +1970,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-tasoho/",
-      "lastCheckedAt": "2026-12-01T08:25:23.852Z",
+      "lastCheckedAt": "2026-12-02T14:58:00.536Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-e1",
       "cloudTelework": false,
       "cloudBcp": false
@@ -1725,7 +2053,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl1-lasoho/",
-      "lastCheckedAt": "2026-12-01T08:25:29.009Z",
+      "lastCheckedAt": "2026-12-02T14:58:05.464Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-e1",
       "cloudTelework": true,
       "cloudBcp": true
@@ -1842,7 +2170,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-aaxwb/",
-      "lastCheckedAt": "2026-12-01T08:25:34.776Z",
+      "lastCheckedAt": "2026-12-02T14:58:10.689Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-e2",
       "cloudTelework": true,
       "cloudBcp": true
@@ -1942,7 +2270,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25si3bb/",
-      "lastCheckedAt": "2026-12-01T08:25:39.878Z",
+      "lastCheckedAt": "2026-12-02T14:58:15.599Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2017,7 +2345,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z25si3bb/",
-      "lastCheckedAt": "2026-12-01T08:25:44.947Z",
+      "lastCheckedAt": "2026-12-02T14:58:20.535Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2116,7 +2444,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25si3bub/",
-      "lastCheckedAt": "2026-12-01T08:25:49.977Z",
+      "lastCheckedAt": "2026-12-02T14:58:25.634Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2203,7 +2531,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25wi3bb/",
-      "lastCheckedAt": "2026-12-01T08:25:55.168Z",
+      "lastCheckedAt": "2026-12-02T14:58:30.477Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2297,7 +2625,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z25wi3bb/",
-      "lastCheckedAt": "2026-12-01T08:26:00.729Z",
+      "lastCheckedAt": "2026-12-02T14:58:35.435Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2384,7 +2712,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25wi3bub/",
-      "lastCheckedAt": "2026-12-01T08:26:06.093Z",
+      "lastCheckedAt": "2026-12-02T14:58:40.515Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2499,7 +2827,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25si3bu/",
-      "lastCheckedAt": "2026-12-01T08:26:11.565Z",
+      "lastCheckedAt": "2026-12-02T14:58:45.766Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2582,7 +2910,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25satb/",
-      "lastCheckedAt": "2026-12-01T08:26:17.036Z",
+      "lastCheckedAt": "2026-12-02T14:58:50.735Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2665,7 +2993,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z25satb/",
-      "lastCheckedAt": "2026-12-01T08:26:22.032Z",
+      "lastCheckedAt": "2026-12-02T14:58:55.605Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2772,7 +3100,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25satbu/",
-      "lastCheckedAt": "2026-12-01T08:26:27.420Z",
+      "lastCheckedAt": "2026-12-02T14:59:00.574Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2855,7 +3183,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25watb/",
-      "lastCheckedAt": "2026-12-01T08:26:32.664Z",
+      "lastCheckedAt": "2026-12-02T14:59:05.657Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -2938,7 +3266,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z25watb/",
-      "lastCheckedAt": "2026-12-01T08:26:37.818Z",
+      "lastCheckedAt": "2026-12-02T14:59:10.588Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3045,7 +3373,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25watbu/",
-      "lastCheckedAt": "2026-12-01T08:26:42.826Z",
+      "lastCheckedAt": "2026-12-02T14:59:15.622Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3152,7 +3480,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22si3b/",
-      "lastCheckedAt": "2026-12-01T08:26:47.969Z",
+      "lastCheckedAt": "2026-12-02T14:59:20.656Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3235,7 +3563,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z22si3b/",
-      "lastCheckedAt": "2026-12-01T08:26:53.195Z",
+      "lastCheckedAt": "2026-12-02T14:59:25.614Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3342,7 +3670,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22si3bu/",
-      "lastCheckedAt": "2026-12-01T08:26:58.506Z",
+      "lastCheckedAt": "2026-12-02T14:59:30.574Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3425,7 +3753,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22satb/",
-      "lastCheckedAt": "2026-12-01T08:27:03.813Z",
+      "lastCheckedAt": "2026-12-02T14:59:35.416Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3507,7 +3835,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z22satb/",
-      "lastCheckedAt": "2026-12-01T08:27:09.007Z",
+      "lastCheckedAt": "2026-12-02T14:59:40.292Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3589,7 +3917,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22satbu/",
-      "lastCheckedAt": "2026-12-01T08:27:14.092Z",
+      "lastCheckedAt": "2026-12-02T14:59:45.617Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3672,7 +4000,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22watb/",
-      "lastCheckedAt": "2026-12-01T08:27:19.531Z",
+      "lastCheckedAt": "2026-12-02T14:59:50.464Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3754,7 +4082,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z22watb/",
-      "lastCheckedAt": "2026-12-01T08:27:24.840Z",
+      "lastCheckedAt": "2026-12-02T14:59:55.378Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3836,7 +4164,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22watbu/",
-      "lastCheckedAt": "2026-12-01T08:27:29.922Z",
+      "lastCheckedAt": "2026-12-02T15:00:00.264Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -3901,7 +4229,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z10atb/",
-      "lastCheckedAt": "2026-12-01T08:27:35.142Z",
+      "lastCheckedAt": "2026-12-02T15:00:05.143Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2019",
       "cloudTelework": false,
       "cloudBcp": true
@@ -4037,7 +4365,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl6-hab/",
-      "lastCheckedAt": "2026-12-01T08:27:40.517Z",
+      "lastCheckedAt": "2026-12-02T15:00:10.305Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h2",
       "cloudTelework": false,
       "cloudBcp": true
@@ -4147,7 +4475,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-haexb/",
-      "lastCheckedAt": "2026-12-01T08:27:45.710Z",
+      "lastCheckedAt": "2026-12-02T15:00:15.344Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h2",
       "cloudTelework": false,
       "cloudBcp": true
@@ -4245,191 +4573,10 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-lv/",
-      "lastCheckedAt": "2026-12-01T08:27:50.872Z",
+      "lastCheckedAt": "2026-12-02T15:00:20.388Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": false
-    },
-    {
-      "id": "hdl2-lh",
-      "name": "LAN DISK（HDL2-LHシリーズ）",
-      "series": "LAN DISK LH",
-      "os": "Linux OS",
-      "install": "BOXタイプ",
-      "bay": "2ベイ",
-      "officeSize": "大規模：～150人",
-      "officeSizeMax": 150,
-      "imageUrl": "https://www.iodata.jp/image/hdl2-lh_l.jpg",
-      "raidSupport": [
-        "RAIDeX",
-        "RAID 0",
-        "RAID 1"
-      ],
-      "defaultRaid": "RAIDeX",
-      "warrantyYears": 3,
-      "maintenanceService": null,
-      "status": "現行",
-      "features": [
-        "RAIDeX",
-        "10GbE",
-        "NAS専用HDD",
-        "データ復旧サービス",
-        "リモートアクセス",
-        "NarSuS",
-        "NarSuSクラウドバックアップ",
-        "ワンタッチセキュア",
-        "多要素認証",
-        "ログインロックアウト"
-      ],
-      "lanSpeedMax": "10G",
-      "lanMaxPorts": 2,
-      "specDetails": {
-        "cpu": "intel Atom X7433RE 3.4GHz／4コア／4スレッド",
-        "memoryCapacity": "DDR5 8GB",
-        "osEdition": "Linux OS（オリジナル）",
-        "lanPort": "10GbE LAN port （10GBASE-T／5GBASE-T／2.5GBASE-T／1000BASE-T／100BASE-TX）背面×2 / 2.5GbE LAN port （2.5GBASE-T／1000BASE-T）背面×1",
-        "usbPort": null,
-        "videoOutput": null
-      },
-      "variants": [
-        {
-          "sku": "HDL2-LH02",
-          "capacityTB": 2,
-          "priceIncTax": 319000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 1,
-            "raid1": 1,
-            "raid0": 2
-          }
-        },
-        {
-          "sku": "HDL2-LH02/02",
-          "capacityTB": 2,
-          "priceIncTax": 385000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 1,
-            "raid1": 1,
-            "raid0": 2
-          }
-        },
-        {
-          "sku": "HDL2-LH04",
-          "capacityTB": 4,
-          "priceIncTax": 330000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 2,
-            "raid1": 2,
-            "raid0": 4
-          }
-        },
-        {
-          "sku": "HDL2-LH04/04",
-          "capacityTB": 4,
-          "priceIncTax": 396000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 2,
-            "raid1": 2,
-            "raid0": 4
-          }
-        },
-        {
-          "sku": "HDL2-LH08",
-          "capacityTB": 8,
-          "priceIncTax": 352000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 4,
-            "raid1": 4,
-            "raid0": 8
-          }
-        },
-        {
-          "sku": "HDL2-LH08/08",
-          "capacityTB": 8,
-          "priceIncTax": 484000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 4,
-            "raid1": 4,
-            "raid0": 8
-          }
-        },
-        {
-          "sku": "HDL2-LH16",
-          "capacityTB": 16,
-          "priceIncTax": 462000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 8,
-            "raid1": 8,
-            "raid0": 16
-          }
-        },
-        {
-          "sku": "HDL2-LH16/16",
-          "capacityTB": 16,
-          "priceIncTax": 720500,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 8,
-            "raid1": 8,
-            "raid0": 16
-          }
-        },
-        {
-          "sku": "HDL2-LH32",
-          "capacityTB": 32,
-          "priceIncTax": 781000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 16,
-            "raid1": 16,
-            "raid0": 32
-          }
-        },
-        {
-          "sku": "HDL2-LH48",
-          "capacityTB": 48,
-          "priceIncTax": 979000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 24,
-            "raid1": 24,
-            "raid0": 48
-          }
-        },
-        {
-          "sku": "HDL2-LH64",
-          "capacityTB": 64,
-          "priceIncTax": 1331000,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 32,
-            "raid1": 32,
-            "raid0": 64
-          }
-        }
-      ],
-      "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-lh/",
-      "lastCheckedAt": "2026-12-01T08:27:56.203Z",
-      "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
-      "cloudTelework": false,
-      "cloudBcp": true
     },
     {
       "id": "hdl2-habtm5",
@@ -4507,7 +4654,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-habtm5/",
-      "lastCheckedAt": "2026-12-01T08:28:01.530Z",
+      "lastCheckedAt": "2026-12-02T15:00:25.324Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm",
       "cloudTelework": false,
       "cloudBcp": false
@@ -4612,7 +4759,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-hab/",
-      "lastCheckedAt": "2026-12-01T08:28:06.926Z",
+      "lastCheckedAt": "2026-12-02T15:00:30.367Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h2",
       "cloudTelework": true,
       "cloudBcp": true
@@ -4692,7 +4839,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-xabtm5/",
-      "lastCheckedAt": "2026-12-01T08:28:12.276Z",
+      "lastCheckedAt": "2026-12-02T15:00:35.290Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm",
       "cloudTelework": false,
       "cloudBcp": false
@@ -4784,7 +4931,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-xab/",
-      "lastCheckedAt": "2026-12-01T08:28:17.548Z",
+      "lastCheckedAt": "2026-12-02T15:00:40.239Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h2",
       "cloudTelework": true,
       "cloudBcp": true
@@ -4877,7 +5024,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-lv/",
-      "lastCheckedAt": "2026-12-01T08:28:22.716Z",
+      "lastCheckedAt": "2026-12-02T15:00:45.185Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": false
@@ -4983,7 +5130,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl2-len/",
-      "lastCheckedAt": "2026-12-01T08:28:27.934Z",
+      "lastCheckedAt": "2026-12-02T15:00:50.128Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-e1",
       "cloudTelework": true,
       "cloudBcp": true
@@ -5063,7 +5210,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl1-len/",
-      "lastCheckedAt": "2026-12-01T08:28:33.065Z",
+      "lastCheckedAt": "2026-12-02T15:00:55.019Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-e1",
       "cloudTelework": true,
       "cloudBcp": true
@@ -5151,150 +5298,9 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl-aaxw/",
-      "lastCheckedAt": "2026-12-01T08:28:38.524Z",
+      "lastCheckedAt": "2026-12-02T15:00:59.951Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-e2",
       "cloudTelework": true,
-      "cloudBcp": true
-    },
-    {
-      "id": "hdl4-lhu",
-      "name": "LAN DISK（HDL4-LHUシリーズ）",
-      "series": "LAN DISK LH",
-      "os": "Linux OS",
-      "install": "ラックマウントタイプ",
-      "bay": "4ベイ",
-      "officeSize": "大規模：～150人",
-      "officeSizeMax": 150,
-      "imageUrl": "https://www.iodata.jp/image/hdl4-lhu_l.jpg",
-      "raidSupport": [
-        "RAIDeX",
-        "RAID 0",
-        "RAID 5",
-        "RAID 6"
-      ],
-      "defaultRaid": "RAIDeX",
-      "warrantyYears": 3,
-      "maintenanceService": null,
-      "status": "現行",
-      "features": [
-        "RAIDeX",
-        "10GbE",
-        "NAS専用HDD",
-        "データ復旧サービス",
-        "リモートアクセス",
-        "NarSuS",
-        "NarSuSクラウドバックアップ",
-        "ワンタッチセキュア",
-        "多要素認証",
-        "ログインロックアウト"
-      ],
-      "lanSpeedMax": "10G",
-      "lanMaxPorts": 2,
-      "specDetails": {
-        "cpu": "intel Atom X7433RE 3.4GHz／4コア／4スレッド",
-        "memoryCapacity": "DDR5 8GB",
-        "osEdition": "Linux OS（オリジナル）",
-        "lanPort": "10GbE LAN port （10GBASE-T／5GBASE-T／2.5GBASE-T／1000BASE-T／100BASE-TX）背面×2 / 2.5GbE LAN port （2.5GBASE-T／1000BASE-T）背面×1",
-        "usbPort": null,
-        "videoOutput": null
-      },
-      "variants": [
-        {
-          "sku": "HDL4-LH04U",
-          "capacityTB": 4,
-          "priceIncTax": 500500,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 2,
-            "raid6": 2,
-            "raid5": 3,
-            "raid0": 4
-          }
-        },
-        {
-          "sku": "HDL4-LH08U",
-          "capacityTB": 8,
-          "priceIncTax": 522500,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 4,
-            "raid6": 4,
-            "raid5": 6,
-            "raid0": 8
-          }
-        },
-        {
-          "sku": "HDL4-LH16U",
-          "capacityTB": 16,
-          "priceIncTax": 577500,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 8,
-            "raid6": 8,
-            "raid5": 12,
-            "raid0": 16
-          }
-        },
-        {
-          "sku": "HDL4-LH32U",
-          "capacityTB": 32,
-          "priceIncTax": 808500,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 16,
-            "raid6": 16,
-            "raid5": 24,
-            "raid0": 32
-          }
-        },
-        {
-          "sku": "HDL4-LH64U",
-          "capacityTB": 64,
-          "priceIncTax": 1237500,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 32,
-            "raid6": 32,
-            "raid5": 48,
-            "raid0": 64
-          }
-        },
-        {
-          "sku": "HDL4-LH96U",
-          "capacityTB": 96,
-          "priceIncTax": 1699500,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 48,
-            "raid6": 48,
-            "raid5": 72,
-            "raid0": 96
-          }
-        },
-        {
-          "sku": "HDL4-LH128U",
-          "capacityTB": 128,
-          "priceIncTax": 2348500,
-          "jan": "",
-          "status": "現行",
-          "effectiveCapacityTB": {
-            "raidex": 64,
-            "raid6": 64,
-            "raid5": 96,
-            "raid0": 128
-          }
-        }
-      ],
-      "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-lhu/",
-      "lastCheckedAt": "2026-12-01T08:28:43.864Z",
-      "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
-      "cloudTelework": false,
       "cloudBcp": true
     },
     {
@@ -5426,7 +5432,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-hab-u/",
-      "lastCheckedAt": "2026-12-01T08:28:48.944Z",
+      "lastCheckedAt": "2026-12-02T15:01:04.936Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h2",
       "cloudTelework": true,
       "cloudBcp": true
@@ -5524,7 +5530,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/hdl4-lvu/",
-      "lastCheckedAt": "2026-12-01T08:28:54.306Z",
+      "lastCheckedAt": "2026-12-02T15:01:09.840Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#linux-h1",
       "cloudTelework": false,
       "cloudBcp": true
@@ -5594,7 +5600,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/general/bcsp-lvreut/",
-      "lastCheckedAt": "2026-12-01T08:28:59.337Z",
+      "lastCheckedAt": "2026-12-02T15:01:14.670Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm",
       "cloudTelework": false,
       "cloudBcp": false
@@ -5707,7 +5713,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z25si3b/",
-      "lastCheckedAt": "2026-12-01T08:29:04.719Z",
+      "lastCheckedAt": "2026-12-02T15:01:19.656Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": false
@@ -5784,7 +5790,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22watab/",
-      "lastCheckedAt": "2026-12-01T08:29:09.828Z",
+      "lastCheckedAt": "2026-12-02T15:01:24.529Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": false
@@ -5872,7 +5878,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z25si3b/",
-      "lastCheckedAt": "2026-12-01T08:29:15.154Z",
+      "lastCheckedAt": "2026-12-02T15:01:29.533Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2025",
       "cloudTelework": false,
       "cloudBcp": true
@@ -5949,7 +5955,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z22si3ab/",
-      "lastCheckedAt": "2026-12-01T08:29:20.380Z",
+      "lastCheckedAt": "2026-12-02T15:01:34.430Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -6026,7 +6032,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z22satab/",
-      "lastCheckedAt": "2026-12-01T08:29:25.576Z",
+      "lastCheckedAt": "2026-12-02T15:01:39.278Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -6103,7 +6109,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl2-z22watab/",
-      "lastCheckedAt": "2026-12-01T08:29:30.959Z",
+      "lastCheckedAt": "2026-12-02T15:01:44.157Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -6179,7 +6185,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22satau/",
-      "lastCheckedAt": "2026-12-01T08:29:36.079Z",
+      "lastCheckedAt": "2026-12-02T15:01:48.926Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -6256,7 +6262,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22sataub/",
-      "lastCheckedAt": "2026-12-01T08:29:41.325Z",
+      "lastCheckedAt": "2026-12-02T15:01:53.780Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
@@ -6333,7 +6339,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/nas/wss-nas/hdl4-z22wataub/",
-      "lastCheckedAt": "2026-12-01T08:29:46.602Z",
+      "lastCheckedAt": "2026-12-02T15:01:58.791Z",
       "backupHddUrl": "https://www.iodata.jp/pio/io/nas/landisk/hdd.htm#windows2022",
       "cloudTelework": false,
       "cloudBcp": true
